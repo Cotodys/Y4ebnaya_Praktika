@@ -17,22 +17,22 @@ public class PlayerMovement_IGN : MonoBehaviour
     {
         if (Input.GetKey(KeyCode.W))
         {
-            transform.position += Vector3.forward * _playerSpeed * Time.deltaTime;          
+            transform.position += transform.forward * _playerSpeed * Time.deltaTime;          
         }
 
         if (Input.GetKey(KeyCode.S))
         {
-            transform.position += Vector3.back * _playerSpeed * Time.deltaTime;
+            transform.position += -transform.forward * _playerSpeed * Time.deltaTime;
         }
 
         if (Input.GetKey(KeyCode.A))
         {
-            transform.position += Vector3.left * _playerSpeed * Time.deltaTime;
+            transform.position += -transform.right * _playerSpeed * Time.deltaTime;
         }
 
         if (Input.GetKey(KeyCode.D))
         {
-            transform.position += Vector3.right * _playerSpeed * Time.deltaTime;
+            transform.position += transform.right * _playerSpeed * Time.deltaTime;
         }
 
         if (Input.GetKeyDown(KeyCode.Space) && IsGrounded()) 
